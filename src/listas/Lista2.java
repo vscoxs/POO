@@ -22,20 +22,20 @@ public class Lista2 {
   
   // Exercício 1 - Número positivo, negativo ou zero
   
-//  Scanner ex1 = new Scanner(System.in);
-//  
-//  System.out.print("Número: ");
-//  
-//  int numeroex1 = ex1.nextInt();
-//  
-//  if (numeroex1 > 0) {
-//   System.out.println("Positivo");
-//  } else if (numeroex1 < 0) {
-//   System.out.println("Negativo");
-//  } else {
-//   System.out.println("Zero");
-//  }
-//	ex1.close();
+  Scanner ex1 = new Scanner(System.in);
+  
+  System.out.print("Número: ");
+  
+  int numeroex1 = ex1.nextInt();
+  
+  if (numeroex1 > 0) {
+   System.out.println("Positivo");
+  } else if (numeroex1 < 0) {
+   System.out.println("Negativo");
+  } else {
+   System.out.println("Zero");
+  }
+	ex1.close();
   
   // Exercício 2 - Par ou ímpar
   
@@ -469,20 +469,20 @@ public class Lista2 {
 	 
 //	 Exercício 20 - Sistema de imposto
 	 
-	 Scanner ex20 = new Scanner(System.in);
-  
-	 System.out.print("Salário: ");
-	 double salario = ex20.nextDouble();
-	 
-	 if (salario <= 2000) {
-			 System.out.println("Isento");
-	 } else if (salario <= 5000) {
-		 System.out.println("Você deve pagar " + (salario * 0.1) + " de imposto");
-	 } else {
-		 System.out.println("Você deve pagar " + (salario * 0.2) + " de imposto");
-	 }
-	 
-	 ex20.close();
+//	 Scanner ex20 = new Scanner(System.in);
+//  
+//	 System.out.print("Salário: ");
+//	 double salario = ex20.nextDouble();
+//	 
+//	 if (salario <= 2000) {
+//			 System.out.println("Isento");
+//	 } else if (salario <= 5000) {
+//		 System.out.println("Você deve pagar " + (salario * 0.1) + " de imposto");
+//	 } else {
+//		 System.out.println("Você deve pagar " + (salario * 0.2) + " de imposto");
+//	 }
+//	 
+//	 ex20.close();
 
 // ----------------------------------------------------------
 
